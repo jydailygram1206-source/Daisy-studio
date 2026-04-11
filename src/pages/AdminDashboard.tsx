@@ -60,7 +60,7 @@ export default function AdminDashboard() {
                   {products.map(product => (
                     <tr key={product.id} className="hover:bg-chalk/20 transition-colors">
                       <td className="py-4">
-                        <img src={product.image} alt={product.name} className="w-16 h-16 rounded-xl object-cover border border-brook/30" />
+                        <img src={product.images && product.images[0] ? product.images[0] : ''} alt={product.name} className="w-16 h-16 rounded-xl object-cover border border-brook/30" />
                       </td>
                       <td className="py-4 font-medium text-pomelo">{product.name}</td>
                       <td className="py-4 font-medium text-thulian">{product.brand}</td>
